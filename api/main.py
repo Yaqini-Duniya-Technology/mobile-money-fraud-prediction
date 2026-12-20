@@ -595,10 +595,10 @@ def predict_fraud(
             prediction,
 
         "fraud_probability":
-            round(
-                probability,
-                4
-            ),
+            probability,
+
+        "decision_threshold":
+            0.5,
 
         "risk_level":
             risk_level,
