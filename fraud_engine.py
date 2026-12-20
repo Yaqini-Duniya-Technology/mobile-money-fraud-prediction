@@ -149,9 +149,6 @@ def detect_fraud(transaction):
             prediction[0]
         ),
 
-        "fraud_probability": round(
-            float(probability),
-            4
-        )
+        "fraud_probability": float(probability)
 
     }
