@@ -360,7 +360,7 @@ def render_transaction_analysis(current_username, role):
         st.success("✅ LEGITIMATE TRANSACTION")
 
     col1, col2, col3 = st.columns(3)
-    col1.metric("Fraud Probability", f"{probability * 100:.2f}%")
+    col1.metric("Fraud Probability (precise)", f"{probability * 100:.6f}%")
     col2.metric("Risk Level", risk_level)
     col3.metric("Prediction", "Fraud" if prediction == 1 else "Legitimate")
 
